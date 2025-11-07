@@ -1,0 +1,112 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+body {
+    background-color: aliceblue;
+    color: black;
+}
+
+nav {
+    margin-top: 10px;
+    display: flex;
+}
+
+.one {
+    margin-left: 10px;
+    background-color: black;
+    color: aliceblue;
+    font-size: xx-large;
+    height: 50px;
+    width: 80px;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+    text-align: center;
+    padding: 5px;
+}
+
+li {
+    float: left;
+    margin-top: 20px;
+    padding-left: 20px;
+    margin-left: 120px;
+}
+
+.shop {
+    padding-left: 20px;
+}
+
+.icon {
+    margin-top: 20px;
+    margin-left: 290px;
+}
+
+.bigfont {
+    font-size: 80px;
+}
+
+.big {
+    opacity: 0.5;
+}
+
+.mainbody {
+    display: flex;
+    margin-left: 250px;
+}
+
+.bigimg {
+    margin-left: 130px;
+    height: 500px;
+    width: 600px;
+    border-top-right-radius: 200px;
+    border-top-left-radius: 200px;
+    position: relative;
+}
+
+input {
+    padding-left: 30px;
+    position: absolute;
+    background-color: white;
+    border: 0cap;
+    border-radius: 20px;
+    height: 50px;
+    width: 600px;
+    margin-top: -200px;
+    margin-left: 300px;
+
+}
+
+.searchbut {
+    position: absolute;
+    color: black;
+    background-color: bisque;
+    width: 110px;
+    height: auto;
+    margin-top: -193px;
+    margin-left: 780px;
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+    border: 0cap;
+}
+
+.smallimg {
+    margin-left: 790px;
+    position: absolute;
+}
+
+.smallimg>img {
+    border-radius: 50%;
+    height: 30px;
+    width: 30px;
+    margin-top: -120px;
+    margin-left: -10px;
+}
+
+.arrow {
+    margin-top: -35px;
+    position: absolute;
+    font-size: 70px;
+    margin-left: 650px;
+}

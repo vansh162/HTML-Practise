@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex box child tag</title>
+    <style>
+        *{
+            color: white;
+        }
+        .parent{
+            border: 1px solid red;
+            width: 500px;
+            display: flex;
+            gap: 20px;
+            height: 600px;
+        }
+        .one{
+            height: 50px;
+            width: 100px;
+            background-color: red;
+        }
+        .two{
+            order: 2;
+            height: 50px;
+            width: 100px;
+            background-color: red;
+            align-self: flex-end;
+        }
+        .three{
+            align-self: flex-start;
+            order: 1;
+            height: 50px;
+            width: 100px;
+            background-color: red;
+        }
+        .four{
+            order: 3;
+            height: 50px;
+            width: 100px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="one">one</div>
+        <div class="two">two</div>
+        <div class="three">three</div>
+        <div class="four">four</div>
+    </div>
+</body>
+</html>

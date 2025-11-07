@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moving Box</title>
+    <style>
+        div {
+            height: 100px;
+            width: 100px;
+            background-color: red;
+            animation-name: box;
+            animation-duration: 5s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            animation-direction: normal;
+        }
+
+        @keyframes box {
+            0% {}
+
+            25% {
+                background-color: aqua;
+                transform: translate(1415px, 0px);
+            }
+
+            50% {
+                background-color:black;
+                transform: translate(1415px, 580px);
+            }
+
+            75% {
+                background-color:brown;
+                transform: translate(0px, 580px);
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <div></div>
+</body>
+
+</html>

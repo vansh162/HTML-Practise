@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selectors practice</title>
+</head>
+<style>
+    .one p{
+        color: red;
+    }
+    .two>p{
+        color: pink;
+    }
+    .hover{
+        width: 100px;
+        height: 100px;
+        background-color: red;
+    }
+    .hover:hover{
+        width: 200px;
+        height: 200px;
+        background-color: blue;
+    }
+    .nthchild>p:nth-child(even){
+        color: aqua;
+    }
+    .pseudo1::first-letter{
+        color: blueviolet;
+    }
+    .pseudo2::first-line{
+        color: blueviolet;
+    }
+    ::selection{
+        background-color: red;
+    }
+</style>
+<body>
+  <div class="one">
+    <p>wdertfvghbnj</p>
+    <p>wdertfvghbnj</p>
+    <p>wdertfvghbnj</p>
+  </div>  
+  <hr>
+  <div class="two">
+    <p>dcfv</p>
+    <p>dcfv</p>
+    <p>dcfv</p>
+    <div>
+        <p>tfvghbjk</p>
+        <p>tfvghbjk</p>
+        <p>tfvghbjk</p>
+    </div>
+  </div>
+<hr>
+  <div class="hover">
+  </div>
+<hr>
+  <div class="nthchild">
+    <p>xcdtfvgy</p>
+    <p>xcdtfvgy</p>
+    <p>xcdtfvgy</p>
+  </div>
+  <hr>
+  <div class="pseudo1">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus expedita enim suscipit delectus rem vero deserunt est sapiente voluptate quos, dolorem, optio perferendis eius fugiat corporis cum atque sunt nesciunt?
+  </div>
+  <div class="pseudo2">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus expedita enim suscipit delectus rem vero deserunt est sapiente voluptate quos, dolorem, optio perferendis eius fugiat corporis cum atque sunt nesciunt?
+  </div>
+  
+</body>
+</html>

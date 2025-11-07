@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Practice</title>
+    <style>
+        div{
+            background-color: red;
+            height: 300px;
+            width: 300px;
+            /* position: absolute;
+            transform: translate(-50% , -50%);
+            top: 50%;
+            left: 50%; */
+            margin: auto;
+            margin-top: 150px;
+            animation-name: ani;
+            animation-duration: 1s;
+            animation-timing-function:linear;
+            animation-iteration-count: infinite;
+            animation-direction: normal;
+            /* animation-fill-mode: forwards; */
+        }
+        div:hover{
+            transform: scale(2);
+            transform-origin: center center;
+        }
+        @keyframes ani {
+            from{
+                transform: scale(0);
+                border-radius: 0px;
+                background-color: red;
+            }
+            to{
+                transform: scale(6);
+                border-radius: 50%;
+                background-color: aqua;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,51 @@
+body{
+    background-color:beige;
+}
+.main{
+   
+    width: 100%;
+    height: 670px;
+    display: grid;
+    grid-template-columns: repeat(3 , 1fr);
+    gap: 40px;
+}
+.main>div{
+    box-shadow: rgb(85, 91, 255) 0px 0px 0px 3px, rgb(31, 193, 27) 0px 0px 0px 6px, rgb(255, 217, 19) 0px 0px 0px 9px, rgb(255, 156, 85) 0px 0px 0px 12px, rgb(255, 85, 85) 0px 0px 0px 15px;
+    background-color:aliceblue;
+    border-radius: 20px;
+    /* height: 220px;
+    width: 100%; */
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    font-size: 50px;
+    margin-top: 30px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.box{
+    display: flex;
+    flex-direction: column;
+}
+.text{
+    width: 90%;
+    margin: auto;
+    opacity: 0.7;
+}
+.name1{
+    color: gold;
+}
+@media screen and (min-width:768px) and (max-width:1024px){
+    .main{
+        grid-template-columns: repeat(2 , 1fr);
+    }
+}
+@media screen and (min-width:0px) and (max-width:767px){
+    .main{
+        grid-template-columns: repeat(1 , 1fr);
+    }
+}
+.main>div:hover{
+    transform:scale(1.1);
+}
